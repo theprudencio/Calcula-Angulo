@@ -1,0 +1,11 @@
+D:\AplicacoesDesktop\CalculaAngulo\CalculaAngulo\bin\Debug\CalculaAngulo.exe.config
+D:\AplicacoesDesktop\CalculaAngulo\CalculaAngulo\bin\Debug\CalculaAngulo.exe
+D:\AplicacoesDesktop\CalculaAngulo\CalculaAngulo\bin\Debug\CalculaAngulo.pdb
+D:\AplicacoesDesktop\CalculaAngulo\CalculaAngulo\obj\Debug\CalculaAngulo.csproj.AssemblyReference.cache
+D:\AplicacoesDesktop\CalculaAngulo\CalculaAngulo\obj\Debug\CalculaAngulo.Form1.resources
+D:\AplicacoesDesktop\CalculaAngulo\CalculaAngulo\obj\Debug\CalculaAngulo.Properties.Resources.resources
+D:\AplicacoesDesktop\CalculaAngulo\CalculaAngulo\obj\Debug\CalculaAngulo.csproj.GenerateResource.cache
+D:\AplicacoesDesktop\CalculaAngulo\CalculaAngulo\obj\Debug\CalculaAngulo.csproj.CoreCompileInputs.cache
+D:\AplicacoesDesktop\CalculaAngulo\CalculaAngulo\obj\Debug\CalculaAngulo.exe
+D:\AplicacoesDesktop\CalculaAngulo\CalculaAngulo\obj\Debug\CalculaAngulo.pdb
+D:\AplicacoesDesktop\CalculaAngulo\CalculaAngulo\obj\Debug\CalculaAngulo.exe.config
